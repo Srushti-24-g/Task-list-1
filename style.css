@@ -1,0 +1,49 @@
+body {
+  background-color: #fff7ed;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+.wrapper {
+  background: white;
+  padding: 25px;
+  width: 350px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #aaa;
+}
+
+button {
+  padding: 8px 12px;
+}
+
+.task {
+  background: #e0f2fe;
+  padding: 10px;
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #888;
+}
